@@ -131,3 +131,6 @@ Still learning 😄
 - Reviewing blockchain logging patterns.
 - Reviewing authentication mechanisms.
 - Reviewing liquidation mechanisms.
+
+### December
+- Reviewing smart contract deployment networks.
